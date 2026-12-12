@@ -1,0 +1,160 @@
+body{
+    background-image: url('../images/10.jpg');  
+     
+    font-family: 'Verdana', Courier, monospace; 
+    
+}
+
+a{
+    color: white;
+
+}
+
+.container{
+    font-family: 'Verdana', Courier, monospace;
+    color:white;
+}
+
+.track{
+    list-style-type: none;
+}
+
+.angel_of_death{
+    background-image: url('../images/01_track/01_track.png');
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+
+.piece_by_piece{
+     /* Separación vertical entre líneas */
+    
+    line-height: 1.6;   
+    background-image: url('../images/02_track/02_track.png');
+    background-size: cover;
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.angel_of_death li, .piece_by_piece li,  .necrophobic li, .altar_of_sacrifice li , 
+.jesus_saves li , .criminally_insane li{
+    
+    font-weight: bolder;    
+    color: #ffffff;
+    /*Ajusta el fondo azul al ancho exacto del texto y mantiene el salto de línea */
+    width: fit-content; 
+}
+
+.altar_of_sacrifice{
+    background-image: url('../images/04_track/04_track.jpg');
+    background-size: cover;
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.necrophobic{
+    background-image: url('../images/03_track/03_track.jpg');
+    background-size: cover;
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.jesus_saves{
+    background-image: url('../images/05_track/05_track.jpg');
+    background-size: cover;
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.criminally_insane{
+    background-image: url('../images/06_track/06_track.jpg');
+    background-size: cover;
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/*Color de fondo de las letras de cada cancion*/
+
+.angel_of_death li{
+    background-color: rgba(161, 2, 2, 0.75); 
+}
+
+.piece_by_piece li{
+    background-color: rgba(197, 24, 19, 0.75); 
+}
+
+.necrophobic li{
+    background-color: rgba(27, 21, 21, 0.75); 
+}
+
+.altar_of_sacrifice li{
+    background-color: rgba(27, 21, 21, 0.75); 
+}
+
+.jesus_saves li{
+    background-color: rgba(27, 21, 21, 0.75);
+}
+
+.criminally_insane li{
+    background-color: rgba(138, 12, 12, 0.75);
+}
+
+.reigning_blood_album{
+    width: 100%;
+    background-image: url('../images/02.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.texto-borde-blanco {
+    /* Contorno blanco nítido */
+    -webkit-text-stroke: 3px #ffffff;
+    paint-order: stroke fill; /* Evita que el borde blanco se coma el relleno rojo */
+  }
+
+
+.menu_letras {
+    position: sticky;
+    top: 20px;
+    align-self: flex-start;
+    height: fit-content;
+}
+
+.menu_letras ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.menu_letras li {
+    margin-bottom: 8px;
+}
+
+.menu_letras a {
+    text-decoration: none;
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.menu_letras a:hover {
+    color: #000;
+}
+
+
+.footer {
+   left: 0;
+   bottom: 0;
+   width: 100%;
+   height: 50px;
+   background-color: rgb(0, 0, 0);
+   color: white;
+   text-align: center;
+}
